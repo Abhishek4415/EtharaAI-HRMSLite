@@ -26,9 +26,11 @@ router.post("/", async (req, res) => {
 
     await employee.save();
     res.status(201).json(employee);
-  } catch (error) {
-    res.status(500).json({ message: "Server error" });
+  }catch (error) {
+    console.error("EMPLOYEE FETCH ERROR:", error);
+    res.status(500).json({ message: error.message });
   }
+
 });
 
 // Get all employees
