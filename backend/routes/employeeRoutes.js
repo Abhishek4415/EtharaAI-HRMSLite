@@ -37,8 +37,10 @@ router.get("/", async (req, res) => {
     const employees = await Employee.find();
     res.json(employees);
   } catch (error) {
-    res.status(500).json({ message: "Server error" });
+    console.error("EMPLOYEE FETCH ERROR:", error);
+    res.status(500).json({ message: error.message });
   }
+
 });
 
 // Delete employee
@@ -47,8 +49,10 @@ router.delete("/:id", async (req, res) => {
     await Employee.findByIdAndDelete(req.params.id);
     res.json({ message: "Employee deleted" });
   } catch (error) {
-    res.status(500).json({ message: "Server error" });
+    console.error("EMPLOYEE FETCH ERROR:", error);
+    res.status(500).json({ message: error.message });
   }
+
 });
 
 module.exports = router;
