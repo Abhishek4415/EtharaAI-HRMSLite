@@ -466,48 +466,7 @@ export default function Dashboard() {
               <p className="text-slate-500 text-sm">No attendance marked today</p>
             </div>
           )}
-        </div>
-
-        {/* Quick Actions */}
-        <div className="mt-6 bg-gradient-to-r from-indigo-600 via-blue-600 to-cyan-600 rounded-2xl shadow-lg p-8 text-white relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-64 h-64 bg-white opacity-5 rounded-full -mr-32 -mt-32"></div>
-          <div className="absolute bottom-0 left-0 w-48 h-48 bg-white opacity-5 rounded-full -ml-24 -mb-24"></div>
-          <div className="relative z-10">
-            <h2 className="text-2xl font-bold mb-2">Ready to make hiring simple?</h2>
-            <p className="text-blue-100 mb-6">Quick access to essential HRMS features</p>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-              <button onClick={() => (window.location.href = "/add-employee")} className="bg-white bg-opacity-10 hover:bg-opacity-20 backdrop-blur-sm rounded-xl p-5 text-left transition-all duration-200 border border-white border-opacity-20 hover:border-opacity-30 group">
-                <div className="w-10 h-10 bg-white bg-opacity-20 rounded-lg flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
-                  <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z" />
-                  </svg>
-                </div>
-                <h3 className="font-bold text-lg mb-1">Add Employee</h3>
-                <p className="text-sm text-blue-100">Add new team members</p>
-              </button>
-
-              <button onClick={() => (window.location.href = "/attendance")} className="bg-white bg-opacity-10 hover:bg-opacity-20 backdrop-blur-sm rounded-xl p-5 text-left transition-all duration-200 border border-white border-opacity-20 hover:border-opacity-30 group">
-                <div className="w-10 h-10 bg-white bg-opacity-20 rounded-lg flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
-                  <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
-                  </svg>
-                </div>
-                <h3 className="font-bold text-lg mb-1">Mark Attendance</h3>
-                <p className="text-sm text-blue-100">Record employee presence</p>
-              </button>
-
-              <button onClick={() => (window.location.href = "/reports")} className="bg-white bg-opacity-10 hover:bg-opacity-20 backdrop-blur-sm rounded-xl p-5 text-left transition-all duration-200 border border-white border-opacity-20 hover:border-opacity-30 group">
-                <div className="w-10 h-10 bg-white bg-opacity-20 rounded-lg flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
-                  <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-                  </svg>
-                </div>
-                <h3 className="font-bold text-lg mb-1">View Reports</h3>
-                <p className="text-sm text-blue-100">Generate insights</p>
-              </button>
-            </div>
-          </div>
-        </div>
+        </div>       
       </div>
     </div>
   );
